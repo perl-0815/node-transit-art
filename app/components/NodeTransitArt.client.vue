@@ -750,12 +750,11 @@ onBeforeUnmount(() => {
       ref="host"
       class="canvas-host"
       role="img"
-      aria-label="正三角形格子の頂点で成長する光のノードを、互いに衝突を避ける白い線が隣接点ごとに高速巡回するジェネラティブアート"
+      aria-label="彗星のような光跡が巡るNODE TRANSIT"
     />
 
     <div class="interface" aria-hidden="true">
       <div class="identity">
-        <span class="index">STUDY / 01</span>
         <h1>NODE<br>TRANSIT</h1>
       </div>
 
