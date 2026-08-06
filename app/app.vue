@@ -1,9 +1,9 @@
 <script setup lang="ts">
 const title = 'NODE TRANSIT — Generative Study'
 const description =
-  '成長するノードを彗星のような白い光跡が巡回する、p5.jsによるジェネラティブ・メディアアート。'
+  '彗星のような光跡が巡るNODE TRANSIT'
 const imageAlt =
-  '正三角形格子の白いノードを、彗星のような光跡が巡るNODE TRANSITのプレビュー'
+  '彗星のような光跡が巡るNODE TRANSIT'
 
 const config = useRuntimeConfig()
 const requestUrl = useRequestURL()
