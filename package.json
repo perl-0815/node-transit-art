@@ -19,5 +19,9 @@
   "devDependencies": {
     "typescript": "^5.9.3",
     "vue-tsc": "^3.3.9"
+  },
+  "overrides": {
+    "tar": "8.1.1",
+    "readdir-glob": "4.0.0"
   }
 }
